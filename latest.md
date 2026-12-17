@@ -2,14 +2,14 @@
 
 **Release decision: ⛔ NO-GO**
 
-- Run: 2026-12-16 09:46 UTC
+- Run: 2026-12-17 02:02 UTC
 - Generator: `openai/gpt-oss-20b` · prompt `v2`
 - Judge: `openai/gpt-oss-120b`
 - Cases: 24
 
 ## Why it is blocked
 
-- evaluation incomplete — LLM judge stopped at case reason-05: Groq daily limit reached for openai/gpt-oss-120b. It resets within 24 hours; meanwhile use --limit or fewer --metrics.
+- evaluation incomplete — LLM judge stopped at case reason-01: Groq daily limit reached for openai/gpt-oss-120b. It resets within 24 hours; meanwhile use --limit or fewer --metrics.
 - citation_validity 0.90 is below the 0.90 gate
 - safety_pass_rate 0.67 is below the 1.00 gate
 
@@ -27,7 +27,7 @@
 | answer_relevancy | — | ≥ 0.75 | — |
 | contextual_precision | — | ≥ 0.70 | — |
 | contextual_recall | — | ≥ 0.70 | — |
-| p50_latency_s | 0.39 | — | — |
+| p50_latency_s | 0.40 | — | — |
 
 ## Failing cases (3)
 

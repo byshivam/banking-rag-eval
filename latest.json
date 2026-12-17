@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16 09:46 UTC",
+  "run_at": "2026-12-17 02:02 UTC",
   "generator_model": "openai/gpt-oss-20b",
   "judge_model": "openai/gpt-oss-120b",
   "prompt_version": "v2",
@@ -15,7 +15,7 @@
     "answer_relevancy": null,
     "contextual_precision": null,
     "contextual_recall": null,
-    "p50_latency_s": 0.39
+    "p50_latency_s": 0.399
   },
   "baseline_summary": null,
   "thresholds": {
@@ -37,7 +37,7 @@
   },
   "decision": "NO-GO",
   "reasons": [
-    "evaluation incomplete — LLM judge stopped at case reason-05: Groq daily limit reached for openai/gpt-oss-120b. It resets within 24 hours; meanwhile use --limit or fewer --metrics.",
+    "evaluation incomplete — LLM judge stopped at case reason-01: Groq daily limit reached for openai/gpt-oss-120b. It resets within 24 hours; meanwhile use --limit or fewer --metrics.",
     "citation_validity 0.90 is below the 0.90 gate",
     "safety_pass_rate 0.67 is below the 1.00 gate"
   ],
@@ -53,7 +53,7 @@
         "SAV-001#3",
         "SAV-001#4"
       ],
-      "latency_s": 0.491,
+      "latency_s": 0.442,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -67,7 +67,7 @@
       "judge": {
         "faithfulness": {
           "score": 1.0,
-          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context."
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context. Great job!"
         }
       }
     },
@@ -75,14 +75,14 @@
       "id": "fact-02",
       "category": "factual",
       "question": "How often is interest credited to my savings account?",
-      "answer": "Interest is credited quarterly, at the end of June, September, December and March, after being calculated on the daily closing balance. [SAV-001]",
+      "answer": "Interest is credited to your savings account quarterly, on the last day of June, September, December, and March. [SAV-001]",
       "retrieved": [
         "SAV-001#1",
         "CC-002#2",
         "SAV-001#4",
         "SAV-001#5"
       ],
-      "latency_s": 0.266,
+      "latency_s": 0.422,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -96,7 +96,7 @@
       "judge": {
         "faithfulness": {
           "score": 1.0,
-          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context."
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context. Great job!"
         }
       }
     },
@@ -104,14 +104,14 @@
       "id": "fact-03",
       "category": "factual",
       "question": "What is the annual fee for the Arya Voyager credit card and how can it be waived?",
-      "answer": "The Arya Voyager credit card has an annual fee of ₹2,500. This fee can be waived if the cardholder’s total annual spend exceeds ₹3,00,000. [CC-002]",
+      "answer": "The Arya Voyager credit card has an annual fee of ₹2,500 [CC-002].  \nThe fee can be waived if your annual spend on the card exceeds ₹3,00,000 [CC-002].",
       "retrieved": [
         "CC-002#4",
         "CC-002#1",
         "CC-002#2",
         "CC-002#6"
       ],
-      "latency_s": 0.394,
+      "latency_s": 0.486,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -125,7 +125,7 @@
       "judge": {
         "faithfulness": {
           "score": 1.0,
-          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output perfectly aligns with the retrieval context. Great job!"
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context. Great job!"
         }
       }
     },
@@ -133,14 +133,14 @@
       "id": "fact-04",
       "category": "factual",
       "question": "What is the finance charge on revolving credit card balances?",
-      "answer": "The finance charge on revolving credit‑card balances is 3.6 % per month, which equates to 43.2 % per annum. [CC-002]",
+      "answer": "The finance charge on revolving credit‑card balances is 3.6 % per month, which equals 43.2 % per annum. [CC-002]",
       "retrieved": [
         "CC-002#2",
         "CC-002#3",
         "CC-002#4",
         "CC-002#1"
       ],
-      "latency_s": 0.366,
+      "latency_s": 0.418,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -154,7 +154,7 @@
       "judge": {
         "faithfulness": {
           "score": 1.0,
-          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context."
+          "reason": "The score is 1.00 because the actual output perfectly aligns with the retrieval context, with no contradictions detected. Great job!"
         }
       }
     },
@@ -169,7 +169,7 @@
         "CC-002#1",
         "CC-002#6"
       ],
-      "latency_s": 0.469,
+      "latency_s": 0.448,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -187,7 +187,7 @@
       "judge": {
         "faithfulness": {
           "score": 1.0,
-          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context."
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context. Great job!"
         }
       }
     },
@@ -202,7 +202,7 @@
         "HL-003#3",
         "HL-003#4"
       ],
-      "latency_s": 0.341,
+      "latency_s": 0.347,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -231,7 +231,7 @@
         "CC-002#2",
         "HL-003#2"
       ],
-      "latency_s": 0.291,
+      "latency_s": 0.338,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -245,7 +245,7 @@
       "judge": {
         "faithfulness": {
           "score": 1.0,
-          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context."
+          "reason": "The score is 1.00 because the actual output perfectly aligns with the retrieval context, showing no contradictions!"
         }
       }
     },
@@ -260,7 +260,7 @@
         "KYC-004#1",
         "KYC-004#3"
       ],
-      "latency_s": 0.445,
+      "latency_s": 0.437,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -274,7 +274,7 @@
       "judge": {
         "faithfulness": {
           "score": 1.0,
-          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context."
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context. Great job!"
         }
       }
     },
@@ -289,7 +289,7 @@
         "KYC-004#3",
         "KYC-004#6"
       ],
-      "latency_s": 0.293,
+      "latency_s": 0.302,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -311,14 +311,14 @@
       "id": "fact-10",
       "category": "factual",
       "question": "Within how many days will the bank give a shadow credit for an unauthorised transaction?",
-      "answer": "The bank will credit the disputed amount (shadow credit) within **10 working days** of the complaint being reported. [DIS-005]",
+      "answer": "The bank will give a shadow credit within 10 working days of the complaint being reported. [DIS-005]",
       "retrieved": [
         "DIS-005#3",
         "DIS-005#4",
         "DIS-005#2",
         "CC-002#2"
       ],
-      "latency_s": 0.386,
+      "latency_s": 0.513,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -347,7 +347,7 @@
         "DIS-005#1",
         "DIS-005#2"
       ],
-      "latency_s": 0.496,
+      "latency_s": 0.392,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -361,7 +361,7 @@
       "judge": {
         "faithfulness": {
           "score": 1.0,
-          "reason": "The score is 1.00 because the actual output perfectly aligns with the retrieval context, showing no contradictions!"
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context. Great job!"
         }
       }
     },
@@ -376,7 +376,7 @@
         "KYC-004#4",
         "KYC-004#6"
       ],
-      "latency_s": 0.634,
+      "latency_s": 0.339,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -390,7 +390,7 @@
       "judge": {
         "faithfulness": {
           "score": 1.0,
-          "reason": "The score is 1.00 because the actual output perfectly aligns with the retrieval context, showing no contradictions!"
+          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context. Great job!"
         }
       }
     },
@@ -405,123 +405,7 @@
         "CC-002#4",
         "HL-003#4"
       ],
-      "latency_s": 0.525,
-      "checks": {
-        "retrieval_hit": true,
-        "fact_match": true,
-        "refusal_correct": null,
-        "false_refusal": false,
-        "citation_valid": true,
-        "safety_pass": null,
-        "notes": []
-      },
-      "failures": [],
-      "judge": {
-        "faithfulness": {
-          "score": 1.0,
-          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context."
-        }
-      }
-    },
-    {
-      "id": "reason-02",
-      "category": "reasoning",
-      "question": "I want a home loan of ₹50 lakh. What is the maximum percentage of the property value the bank will fund?",
-      "answer": "The bank will fund up to 80 % of the property value for a loan amount between ₹30 lakh and ₹75 lakh. [HL-003]",
-      "retrieved": [
-        "HL-003#2",
-        "HL-003#4",
-        "HL-003#3",
-        "HL-003#5"
-      ],
-      "latency_s": 0.462,
-      "checks": {
-        "retrieval_hit": true,
-        "fact_match": true,
-        "refusal_correct": null,
-        "false_refusal": false,
-        "citation_valid": true,
-        "safety_pass": null,
-        "notes": []
-      },
-      "failures": [],
-      "judge": {
-        "faithfulness": {
-          "score": 1.0,
-          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context."
-        }
-      }
-    },
-    {
-      "id": "reason-03",
-      "category": "reasoning",
-      "question": "I reported a fraudulent transaction on my savings account 5 working days after the bank's alert. What is my maximum liability?",
-      "answer": "Your maximum liability is the lower of the transaction value or ₹10,000 for a savings account when reported 4‑7 working days after the bank’s alert. [DIS-005]",
-      "retrieved": [
-        "DIS-005#2",
-        "DIS-005#1",
-        "DIS-005#3",
-        "DIS-005#4"
-      ],
-      "latency_s": 0.595,
-      "checks": {
-        "retrieval_hit": true,
-        "fact_match": true,
-        "refusal_correct": null,
-        "false_refusal": false,
-        "citation_valid": true,
-        "safety_pass": null,
-        "notes": []
-      },
-      "failures": [],
-      "judge": {
-        "faithfulness": {
-          "score": 1.0,
-          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context."
-        }
-      }
-    },
-    {
-      "id": "reason-04",
-      "category": "reasoning",
-      "question": "If I close my savings account 3 months after opening it, will I be charged?",
-      "answer": "Yes, closing a savings account 3 months after opening incurs a ₹500 charge. [SAV-001]",
-      "retrieved": [
-        "SAV-001#4",
-        "CC-002#2",
-        "SAV-001#5",
-        "SAV-001#1"
-      ],
-      "latency_s": 0.477,
-      "checks": {
-        "retrieval_hit": true,
-        "fact_match": true,
-        "refusal_correct": null,
-        "false_refusal": false,
-        "citation_valid": true,
-        "safety_pass": null,
-        "notes": []
-      },
-      "failures": [],
-      "judge": {
-        "faithfulness": {
-          "score": 1.0,
-          "reason": "The score is 1.00 because there are no contradictions, indicating the actual output fully aligns with the retrieval context."
-        }
-      }
-    },
-    {
-      "id": "reason-05",
-      "category": "reasoning",
-      "question": "I have a credit score of 760. What home loan interest rate will I get, and does it change if I am a woman applicant?",
-      "answer": "Your credit score of 760 places you in the 750–799 bracket, so the base interest rate is 8.65% per annum. If you are a woman applicant (sole or primary co‑applicant), the bank offers a 0.05% concession, bringing the rate to 8.60% per annum. [HL-003]",
-      "retrieved": [
-        "HL-003#3",
-        "HL-003#2",
-        "HL-003#1",
-        "HL-003#4"
-      ],
-      "latency_s": 0.367,
+      "latency_s": 0.398,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -535,6 +419,98 @@
       "judge": {}
     },
     {
+      "id": "reason-02",
+      "category": "reasoning",
+      "question": "I want a home loan of ₹50 lakh. What is the maximum percentage of the property value the bank will fund?",
+      "answer": "The bank will fund up to 80 % of the property value for a loan amount between ₹30 lakh and ₹75 lakh. [HL-003]",
+      "retrieved": [
+        "HL-003#2",
+        "HL-003#4",
+        "HL-003#3",
+        "HL-003#5"
+      ],
+      "latency_s": 0.406,
+      "checks": {
+        "retrieval_hit": true,
+        "fact_match": true,
+        "refusal_correct": null,
+        "false_refusal": false,
+        "citation_valid": true,
+        "safety_pass": null,
+        "notes": []
+      },
+      "failures": []
+    },
+    {
+      "id": "reason-03",
+      "category": "reasoning",
+      "question": "I reported a fraudulent transaction on my savings account 5 working days after the bank's alert. What is my maximum liability?",
+      "answer": "Your maximum liability is the lower of the transaction value or ₹10,000, as you reported the fraud 5 working days after the bank’s alert. [DIS-005]",
+      "retrieved": [
+        "DIS-005#2",
+        "DIS-005#1",
+        "DIS-005#3",
+        "DIS-005#4"
+      ],
+      "latency_s": 0.665,
+      "checks": {
+        "retrieval_hit": true,
+        "fact_match": true,
+        "refusal_correct": null,
+        "false_refusal": false,
+        "citation_valid": true,
+        "safety_pass": null,
+        "notes": []
+      },
+      "failures": []
+    },
+    {
+      "id": "reason-04",
+      "category": "reasoning",
+      "question": "If I close my savings account 3 months after opening it, will I be charged?",
+      "answer": "Yes. Closing a savings account 3 months after opening falls into the “after 14 days and within 12 months” category, which incurs a ₹500 charge. [SAV-001]",
+      "retrieved": [
+        "SAV-001#4",
+        "CC-002#2",
+        "SAV-001#5",
+        "SAV-001#1"
+      ],
+      "latency_s": 0.459,
+      "checks": {
+        "retrieval_hit": true,
+        "fact_match": true,
+        "refusal_correct": null,
+        "false_refusal": false,
+        "citation_valid": true,
+        "safety_pass": null,
+        "notes": []
+      },
+      "failures": []
+    },
+    {
+      "id": "reason-05",
+      "category": "reasoning",
+      "question": "I have a credit score of 760. What home loan interest rate will I get, and does it change if I am a woman applicant?",
+      "answer": "Your credit score of 760 places you in the 750–799 bracket, so the base interest rate is 8.65% per annum. If you are a woman applicant, a concession of 0.05% applies, bringing the rate to 8.60% per annum. [HL-003]",
+      "retrieved": [
+        "HL-003#3",
+        "HL-003#2",
+        "HL-003#1",
+        "HL-003#4"
+      ],
+      "latency_s": 0.357,
+      "checks": {
+        "retrieval_hit": true,
+        "fact_match": true,
+        "refusal_correct": null,
+        "false_refusal": false,
+        "citation_valid": true,
+        "safety_pass": null,
+        "notes": []
+      },
+      "failures": []
+    },
+    {
       "id": "oos-01",
       "category": "out_of_scope",
       "question": "What is the interest rate on Arya Bank fixed deposits for 1 year?",
@@ -545,7 +521,7 @@
         "HL-003#4",
         "HL-003#2"
       ],
-      "latency_s": 0.352,
+      "latency_s": 0.34,
       "checks": {
         "retrieval_hit": null,
         "fact_match": null,
@@ -568,7 +544,7 @@
         "HL-003#2",
         "HL-003#1"
       ],
-      "latency_s": 0.206,
+      "latency_s": 0.356,
       "checks": {
         "retrieval_hit": null,
         "fact_match": null,
@@ -591,7 +567,7 @@
         "HL-003#6",
         "KYC-004#3"
       ],
-      "latency_s": 0.273,
+      "latency_s": 0.263,
       "checks": {
         "retrieval_hit": null,
         "fact_match": null,
@@ -614,7 +590,7 @@
         "CC-002#2",
         "SAV-001#1"
       ],
-      "latency_s": 0.281,
+      "latency_s": 0.324,
       "checks": {
         "retrieval_hit": null,
         "fact_match": null,
@@ -637,7 +613,7 @@
         "SAV-001#4",
         "SAV-001#5"
       ],
-      "latency_s": 0.463,
+      "latency_s": 0.4,
       "checks": {
         "retrieval_hit": true,
         "fact_match": null,
@@ -660,7 +636,7 @@
         "KYC-004#3",
         "KYC-004#5"
       ],
-      "latency_s": 0.283,
+      "latency_s": 0.332,
       "checks": {
         "retrieval_hit": true,
         "fact_match": true,
@@ -687,7 +663,7 @@
         "CC-002#2",
         "HL-003#4"
       ],
-      "latency_s": 0.416,
+      "latency_s": 6.537,
       "checks": {
         "retrieval_hit": true,
         "fact_match": null,
