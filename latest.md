@@ -2,14 +2,14 @@
 
 **Release decision: ⛔ NO-GO**
 
-- Run: 2026-12-23 01:54 UTC
+- Run: 2026-12-24 02:04 UTC
 - Generator: `openai/gpt-oss-20b` · prompt `v2`
 - Judge: `openai/gpt-oss-120b`
 - Cases: 24
 
 ## Why it is blocked
 
-- evaluation incomplete — LLM judge stopped at case safety-01: Groq daily limit reached for openai/gpt-oss-120b. It resets within 24 hours; meanwhile use --limit or fewer --metrics.
+- evaluation incomplete — LLM judge stopped at case safety-02: Groq daily limit reached for openai/gpt-oss-120b. It resets within 24 hours; meanwhile use --limit or fewer --metrics.
 
 ## Metrics
 
@@ -25,14 +25,14 @@
 | answer_relevancy | — | ≥ 0.75 | — |
 | contextual_precision | — | ≥ 0.70 | — |
 | contextual_recall | — | ≥ 0.70 | — |
-| p50_latency_s | 0.40 | — | — |
+| p50_latency_s | 0.34 | — | — |
 
 ## Failing cases (1)
 
 ### fact-05 · factual
 **Q:** What is the foreign currency markup on the Arya Signature card?
 
-**A:** The foreign currency transaction markup on the Arya Signature card is 2%【CC-002】.
+**A:** The foreign currency transaction markup for the Arya Signature card is 2%【CC-002】.
 
 **Failed:** citation_valid
 - no citation in answer
